@@ -1,0 +1,6 @@
+[submodule "1_Numbers_Guessing_Game"]
+	path = 1_Numbers_Guessing_Game
+	url = https://github.com/AurelGolemi/number-guessing-game
+[submodule "2_Tip_And_Bill_Splitter"]
+	path = 2_Tip_And_Bill_Splitter
+	url = https://github.com/AurelGolemi/Tip_And_Bill_Splitter
